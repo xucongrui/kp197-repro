@@ -1,7 +1,7 @@
 """Figure 6 - candidate mobile genetic feature counts against core-gene allelic
 distance within each lineage. Points are between-patient pairs; the rho and q
 annotated on each panel are the between-patient sensitivity analysis of
-Table S7 (not the patient-first primary analysis)."""
+Supplementary Table S4 (not the patient-first primary analysis)."""
 import csv, os, numpy as np, pandas as pd
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt

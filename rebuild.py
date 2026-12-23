@@ -1,4 +1,4 @@
-"""Regenerate the v1.46 figures and the Supplementary Table S7 CSV."""
+"""Regenerate the KP197 figures and the Supplementary Table S4 CSV."""
 
 import argparse
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""Table S7 - within-lineage Mantel-type permutation tests relating core-gene
+"""Supplementary Table S4 - within-lineage Mantel-type permutation tests relating core-gene
 allelic distance to the difference in candidate mobile genetic feature count.
 Three analyses: patient-first (primary), between-patient pairs and all pairs.
 Each analysis starts a fresh generator seeded with 20261127, as in the runs
@@ -53,7 +53,7 @@ rows+=run('Patient-first (primary)',      lambda s: ~s.same_patient.astype(bool)
 rows+=run('Between patients (sensitivity)',lambda s: ~s.same_patient.astype(bool), None)
 rows+=run('All isolate pairs (sensitivity)',None,                                  None)
 
-p=os.path.join(OUT,'Table_S7_MGE_allelic_distance_three_sets.csv')
+p=os.path.join(OUT,'Table_S4_MGE_allelic_distance_three_sets.csv')
 with open(p,'w',newline='') as f:
     w=csv.writer(f)
     w.writerow(['analysis','lineage','n_isolates_or_patients','n_pairs','spearman_rho','P_permutation_9999','q_BH3'])
